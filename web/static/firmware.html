@@ -162,21 +162,21 @@ what an observer/analyzer consumes. If the console is silent, the build lacks
 const DATA = [
   {
     title: 'Ikoka Stick (nRF52) — Observer',
-    sub: 'env ikoka_stick_nrf_30dbm_repeater · MeshCore repeater-v1.17.1',
+    sub: 'env ikoka_stick_nrf_30dbm_repeater · MeshCore repeater-v1.19.0',
     files: [
-      { n:'ikoka_stick_nrf_30dbm_repeater_v1.17.1-observer.uf2', s:'784 KB', md5:'b96e30f234fb',
-        tags:[['1.17.1','ok'],['drag/drop','']],
-        kv:[['Build env','ikoka_stick_nrf_30dbm_repeater'],['Source tag','repeater-v1.17.1'],
-            ['Flags','-D MESH_PACKET_LOGGING=1'],['','-D FIRMWARE_VERSION=\'"v1.17.1-observer"\''],
-            ['Flash used','401,292 / 811,008 B (49.5%)'],['RAM used','31,264 / 235,520 B (13.3%)'],
-            ['Size','802,816 bytes'],['MD5','b96e30f234fb…']],
+      { n:'ikoka_stick_nrf_30dbm_repeater_v1.19.0-observer.uf2', s:'757 KB', md5:'4c143d4fe389',
+        tags:[['1.19.0','ok'],['drag/drop','']],
+        kv:[['Build env','ikoka_stick_nrf_30dbm_repeater'],['Source tag','repeater-v1.19.0'],
+            ['Flags','-D MESH_PACKET_LOGGING=1'],['','-D FIRMWARE_VERSION=\'"v1.19.0-observer"\''],
+            ['Flash used','387,256 / 811,008 B (47.7%)'],['RAM used','35,108 / 235,520 B (14.9%)'],
+            ['Built','2026-12-03'],['Size','774,656 bytes'],['MD5','4c143d4fe389…']],
         extra: UF2 + OBS_VERIFY +
           `<h4>Note</h4><p>This is the <b>30 dBm</b> power variant. Flashing a power tier
            that does not match your E22 module can over-drive the PA.</p>` },
-      { n:'ikoka_stick_nrf_30dbm_repeater_v1.17.1-observer.zip', s:'393 KB', md5:'f91d7c314c4d',
-        tags:[['1.17.1','ok'],['DFU','']],
-        kv:[['Build env','ikoka_stick_nrf_30dbm_repeater'],['Source tag','repeater-v1.17.1'],
-            ['Flags','-D MESH_PACKET_LOGGING=1'],['Size','402,095 bytes'],['MD5','f91d7c314c4d…']],
+      { n:'ikoka_stick_nrf_30dbm_repeater_v1.19.0-observer.zip', s:'379 KB', md5:'bae3340648ec',
+        tags:[['1.19.0','ok'],['DFU','']],
+        kv:[['Build env','ikoka_stick_nrf_30dbm_repeater'],['Source tag','repeater-v1.19.0'],
+            ['Flags','-D MESH_PACKET_LOGGING=1'],['Size','388,058 bytes'],['MD5','bae3340648ec…']],
         extra: ZIP + OBS_VERIFY }
     ]
   },
@@ -197,28 +197,8 @@ const DATA = [
         kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial2'],['Source tag','repeater-v1.19.0'],['Flags','-D WITH_RS232_BRIDGE=Serial2'],
             ['UART pins','P0.19 RX / P0.20 TX'],['Size','428,319 bytes'],['MD5','32e70eeb7d36…']],
         extra: ZIP + `<h4>Careful</h4><p>The 19001 and 19003 v1.19.0 files are the same byte size. Match the
-          MD5, not the size.</p>` + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19003-v1.17.1.uf2', s:'852 KB', md5:'effeeb5efa17',
-        tags:[['1.17.1',''],['previous','']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial2'],['Source tag','v1.17.1'],
-            ['Flags','-D WITH_RS232_BRIDGE=Serial2'],['','-D WITH_RS232_BRIDGE_RX=PIN_SERIAL2_RX'],
-            ['','-D WITH_RS232_BRIDGE_TX=PIN_SERIAL2_TX'],['UART pins','P0.19 RX / P0.20 TX'],
-            ['Flash used','436,180 / 815,104 B (53.5%)'],['RAM used','34,712 / 235,520 B (14.7%)'],
-            ['Size','872,448 bytes'],['MD5','effeeb5efa17…']],
-        extra: UF2 + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19003-v1.17.1.zip', s:'427 KB', md5:'6785d9cf2e7e',
-        tags:[['1.17.1',''],['previous','']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial2'],['Flags','-D WITH_RS232_BRIDGE=Serial2'],
-            ['UART pins','P0.19 RX / P0.20 TX'],['Size','436,983 bytes'],['MD5','6785d9cf2e7e…']],
-        extra: ZIP + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19003-v1.16.0.zip', s:'468 KB', md5:'c7a5568f2427',
-        tags:[['1.16.0',''],['rollback','warn']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial2'],['Source tag','v1.16.0'],
-            ['Built','2026-07-03'],['Size','478,915 bytes'],['MD5','c7a5568f2427…']],
-        extra: ZIP + `<h4>Why this file exists</h4><p>Known-good rollback if 1.17.1
-          misbehaves. No <code>.uf2</code> was ever produced for 1.16.0, so this reverts via DFU only.</p>
-          <p><b>Careful:</b> the 19001 v1.16.0 zip is byte-for-byte the same size. Match the
-          MD5 (<code>c7a5568f…</code>) rather than the file size.</p>` + BRIDGE_VERIFY }
+          MD5, not the size.</p>` + BRIDGE_VERIFY }
+
     ]
   },
   {
@@ -238,26 +218,8 @@ const DATA = [
         kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial1'],['Source tag','repeater-v1.19.0'],['Flags','-D WITH_RS232_BRIDGE=Serial1'],
             ['UART pins','P0.15 RX / P0.16 TX'],['Size','428,319 bytes'],['MD5','cd119166d1bf…']],
         extra: ZIP + `<h4>Careful</h4><p>The 19001 and 19003 v1.19.0 files are the same byte size. Match the
-          MD5, not the size.</p>` + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19001-v1.17.1.uf2', s:'852 KB', md5:'cb889c0ec01b',
-        tags:[['1.17.1',''],['previous','']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial1'],['Source tag','v1.17.1'],
-            ['Flags','-D WITH_RS232_BRIDGE=Serial1'],['','-D WITH_RS232_BRIDGE_RX=PIN_SERIAL1_RX'],
-            ['','-D WITH_RS232_BRIDGE_TX=PIN_SERIAL1_TX'],['UART pins','P0.15 RX / P0.16 TX'],
-            ['Flash used','436,180 / 815,104 B (53.5%)'],['RAM used','34,712 / 235,520 B (14.7%)'],
-            ['Size','872,448 bytes'],['MD5','cb889c0ec01b…']],
-        extra: UF2 + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19001-v1.17.1.zip', s:'427 KB', md5:'794fa6c293ca',
-        tags:[['1.17.1',''],['previous','']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial1'],['Flags','-D WITH_RS232_BRIDGE=Serial1'],
-            ['UART pins','P0.15 RX / P0.16 TX'],['Size','436,983 bytes'],['MD5','794fa6c293ca…']],
-        extra: ZIP + BRIDGE_VERIFY },
-      { n:'RAK4631-repeater-bridge-rs232-19001-v1.16.0.zip', s:'468 KB', md5:'b809588a67c5',
-        tags:[['1.16.0',''],['rollback','warn']],
-        kv:[['Build env','RAK_4631_repeater_bridge_rs232_serial1'],['Source tag','v1.16.0'],
-            ['Built','2026-07-03'],['Size','478,915 bytes'],['MD5','b809588a67c5…']],
-        extra: ZIP + `<h4>Careful</h4><p>Same byte size as the 19003 v1.16.0 zip. Match the
-          MD5 (<code>b809588a…</code>), not the size.</p>` + BRIDGE_VERIFY }
+          MD5, not the size.</p>` + BRIDGE_VERIFY }
+
     ]
   },
   {
