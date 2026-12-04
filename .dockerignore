@@ -14,5 +14,4 @@ config.prod.json
 deploy
 cmd/scrub
 cmd/whybridge
-web/static/firmware
 *.log
